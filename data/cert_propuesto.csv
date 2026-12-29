@@ -1,0 +1,10 @@
+item,descripcion,unidad,cantidad,importe_basico,importe_vigente,avance_anterior,avance_final,respaldo
+2.3.1,Excavación de zanja para la colocación de cañería según Pliego. Incluye entubamiento y depresión de napa.,m3,48,3012667.87,3561180.96,0.1961,0.2158,Acta de medición + relevamiento de lo ejecutado
+2.3.3,Relleno de segunda. Incluye la colocación de la malla de advertencia.,m3,264,8018528.24,9478452.72,0.0,0.2014,Acta de medición + relevamiento de lo ejecutado
+2.4.3,Colocación de cañería PEAD corrugada DN750,m,20,2065634.96,2441722.8,0.2288,0.2517,Acta de medición + remitos de cañería
+2.10.2,"Hormigón Tipo H-30, incluye losa bajo clasificadores de arena",m3,18.62,20683287.56,24449069.95,0.5521,0.6768,Remitos de planta + acta de hormigonado
+20.1.2,Cama de asiento y Relleno de primera. Incluye RDC,m3,172.57,42249360.51,42249360.51,0.0283,0.2316,Relevamiento topográfico + acta de medición (ítem MO-3)
+20.4.1,Relleno con extracción lateral o longitudinal,m3,6538.21,164145488.83,164145488.83,0.0,1.0,Relevamiento topográfico + perfiles del camino de acceso (ítem MO-3)
+20.4.2,Excavación suelo sobrante a depósito,m3,5747.27,193642653.16,193642653.16,0.0,1.0,Relevamiento topográfico + perfiles del camino de acceso (ítem MO-3)
+21.4.3,Nuevo - Zanjas de oxidación - Hormigón H-30,m3,23.21,26243879.37,26243879.37,0.0,0.0435,Remitos de planta + acta de hormigonado (ítem MO-3)
+22.2.1,Excavación suelo sobrante a depósito (DMT <300m),m3,39470,764890708.8,764890708.8,0.2456,0.4718,Relevamiento topográfico + cómputo por perfiles de las lagunas (computo lagunas-DICIEMBRE.dwg) (ítem MO-3)

@@ -1,0 +1,33 @@
+id,etapa_n,etapa,documento,responsable,firmas,requisito,aplica,plazo,estado,evidencia,patron,cert15
+01,2,Medición,Medición conjunta de obra del período,Contratista + RT + Inspección,—,Cantidades ejecutadas en diciembre,Siempre,2026-12-31,Pendiente,,,
+02,3,Medición,Acta de Medición,Inspección,RT + Inspección,"Tinta azul, media firma en cada hoja, firma y sello en la última",Siempre,2027-01-05,Pendiente,,ActaMedicion,Sí
+03,3,Medición,Foja de Medición y planilla de certificación (xlsm),Inspección,—,Cantidades del acta; base del certificado,Siempre,2027-01-05,Sin firmas,"18-CertAvance 18-Dic-26-PlantaPinamar-V1-15-12.xlsm, borrador de la Inspección actualizado el 23/12 (mail F. Credaro 23/12, en Mails Adjuntos) con 1-Doc-Respaldatoria- Certif 18 Dic-.xlsx y computo lagunas-DICIEMBRE.dwg; SABAVISA mandó su propio borrador (~$2.000 M) y difiere en movimiento de suelos",CertAvance,Sí
+04,4,Certificado,Certificado de Avance N°18,SSRH liquida / Contratista firma,RT + Intendente,Firmado y sellado; original a la Inspección,Siempre,2027-01-15,Pendiente,,CERTIFICADO N°18,Sí
+05,4,Certificado,Certificado y Acta de Acopio,Contratista + Inspección,RT + Inspección,Si se certifica acopio (el borrador V1 no incluye),Si hay acopio,2027-01-15,Pendiente,,Acopio,
+06,4,Certificado,"Constituto posesorio, remitos y seguro de lo acopiado",Contratista,Contratista,Seguro de incendio/robo o todo riesgo sobre materiales acopiados,Si hay acopio,2027-01-15,Pendiente,,Constituto,
+07,5,Inspección,Informe Técnico de Inspección,Inspección (CALP),Inspector actuante,"Período, tareas, verificación física, fotos, observaciones, conclusión",Siempre,2027-01-10,Pendiente,,Informe de Inspección,Sí
+08,6,Inspección,Anexo Q (check list de presentación),Contratista,RT + Inspección,Tinta azul y sello; detalla toda la documentación presentada,Siempre,2027-01-15,Pendiente,,Anexo,Sí
+09,8,Seguros y pólizas,Seguro de accidentes personales de la Inspección,Contratista,—,Comprobante de pago vigente,Siempre,2027-01-15,Pendiente,,,
+10,8,Seguros y pólizas,Seguro de responsabilidad civil,Contratista,—,Comprobante de pago vigente,Siempre,2027-01-15,Pendiente,,,
+11,8,Seguros y pólizas,Seguro de vehículos de la Inspección,Contratista,—,Comprobante de pago vigente,Siempre,2027-01-15,Pendiente,,,
+12,8,Seguros y pólizas,Seguro todo riesgo construcción y montaje,Contratista,—,Comprobante de pago vigente,Siempre,2027-01-15,Pendiente,,,
+13,8,Seguros y pólizas,Póliza de caución por orden de compra / acopio,Contratista,—,Obligatoria si se certifican ítems de certificación especial (OC o acopio),Si hay OC o acopio,2027-01-15,Pendiente,,Póliza,
+14,8,Seguros y pólizas,Póliza de fondo de reparo,Contratista,—,Vigente y por el monto acumulado del fondo de reparo,Siempre,2027-01-15,Pendiente,,FR,
+15,8,Laboral y fiscal,Formulario 931: DDJJ y comprobante de pago,Contratista,—,Período del certificado,Siempre,2027-01-15,Pendiente,,931,
+16,8,Laboral y fiscal,Formulario 744: DDJJ y comprobante de pago,Contratista,—,Período del certificado,Siempre,2027-01-15,Pendiente,,744,
+17,8,Laboral y fiscal,Seguro de vida colectivo: certificado y pago,Contratista,—,Mensual,Siempre,2027-01-15,Pendiente,,,
+18,8,Laboral y fiscal,Cláusula de no repetición a favor de la Municipalidad,Contratista,—,Mensual,Siempre,2027-01-15,Pendiente,,,
+19,8,Laboral y fiscal,Nómina de ART y nómina del personal,Contratista,—,Mensual,Siempre,2027-01-15,Pendiente,,ART,
+20,8,Laboral y fiscal,"Constancias AFIP: IVA, Ganancias y SUSS",Contratista,—,Vigentes,Siempre,2027-01-15,Pendiente,,AFIP,
+21,8,Laboral y fiscal,DDJJ y pagos de retenciones (si es agente de retención),Contratista,—,Período del certificado,Si corresponde,2027-01-15,Pendiente,,,
+22,8,Laboral y fiscal,Fondo de desempleo: comprobante de depósito,Contratista,—,Mensual,Siempre,2027-01-15,Pendiente,,,
+23,8,Laboral y fiscal,UOCRA: comprobante de pago,Contratista,—,Mensual,Siempre,2027-01-15,Pendiente,,UOCRA,
+24,8,Laboral y fiscal,IERIC: comprobante de pago,Contratista,—,Mensual,Siempre,2027-01-15,Pendiente,,IERIC,
+25,8,Respaldo técnico,Plan de trabajo y curva de inversión vigentes,Contratista,—,"Si cambia con MO-2/MO-3 (PdT-4), adjuntar el nuevo",Siempre,2027-01-15,Pendiente,,Plan de Trabajo,Sí
+26,8,Respaldo técnico,"Órdenes de compra, proformas y datos garantizados",Contratista,—,Respaldo de cada ítem con certificación especial,Si hay OC o acopio,2027-01-15,Pendiente,,O-C,Sí
+27,7,Factura,Factura del contratista,Contratista,Presidente o apoderado,Monto igual al certificado; tinta azul y sello,Siempre,2027-01-15,Pendiente,,Factura,Sí
+28,9,Municipio,Nota del Intendente (solicitud de pago),Municipalidad,Intendente,Solicita formalmente la tramitación y el pago,Siempre,2027-01-10,Pendiente,,Nota Intendente,Sí
+29,11,Municipio,Revisión administrativa del expediente,Municipalidad (V. Yaryour),—,"Firmas, sellos, montos, coherencia y calidad de escaneo",Siempre,2027-01-12,Pendiente,,,
+30,12,Nación,Expediente TAD: Solicitud de pago,Municipalidad (V. Yaryour),Firma GDE,Carátula EX y formulario IF de solicitud de pago,Siempre,2027-01-13,Pendiente,,Solicitud de Pago,Sí
+31,13,Nación,Aprobación y transferencia de Nación,Ministerio de Economía (SOP),—,Promedio histórico: unos 60 días desde el expediente,Siempre,2027-03-14,Pendiente,,,
+32,13,Nación,Rendición de cuentas del pago,Municipalidad,Funcionario responsable,"30 días hábiles desde la acreditación; planilla, extractos y comprobantes",Siempre,,Pendiente,,Rendición,

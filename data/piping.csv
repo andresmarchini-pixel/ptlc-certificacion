@@ -1,0 +1,17 @@
+item,linea,cantidad,avance,orden_compra,acopio,montaje,aprobacion,falta,observacion
+8.1.1,Pretratamiento - CP301 Diámetro 1000 mm en Acero,22.0,0.8177,0,0,0,22381479,22381479,Tope 80%: falta prueba hidráulica
+8.1.2,CP301 - Zanjas Diámetro 700 mm en Acero,230.0,0.345,129211449,86140966,129211449,151471117,496034980,
+8.1.3,Zanjas - CP302 Diámetro 700 mm en Acero,54.0,0.3748,28549610,19033073,28549610,35811358,111943651,
+8.1.4,Zanjas - CP302 Diámetro 1000 mm en Acero,62.0,0.6481,19716353,13144235,19716353,69209562,121786503,
+8.1.5,"CP302 - Sedimentadores Diámetro 800 mm en Acero, incluye cámaras de in",184.0,0.2528,163907903,109271936,163907903,159761908,596849650,
+8.1.6,"Sedimentadores - EB401 Diámetro 400 mm en Acero, incluye cámaras de in",184.0,0.2343,61139586,40759724,61139586,57646343,220685237,
+8.1.7,CC401 - CP301 Diámetro 700 mm en PRFV,90.0,0.6647,3420486,2280324,3420486,13479747,22601042,En curso (OC + acopio + montaje)
+8.2.1,"sedimentadores a filtros DN700/800/1000 mm en PRFV, incluye cámaras de",180.0,0.0,56740646,37827097,56740646,37827097,189135486,
+8.2.2,CC402 a espesador Diámetro 160 mm en PVC K10,115.0,0.0,4875121,3250081,4875121,3250081,16250404,
+8.2.3,"espesador a CC401 Diámetro 110 mm en PVC K10, incluye Pozo de bombeo E",115.0,0.0,6228233,4152155,6228233,4152155,20760775,
+8.2.4,espesador a tornillo prensa DN 75 mm en PVC K10,30.0,0.0,433747,289165,433747,289165,1445824,
+8.2.5,salida tornillo prensa EB601 DN110 mm en PVC K10,30.0,0.0,559610,373074,559610,373074,1865368,
+8.2.6,contralavado filtros DN200 mm en PVC CL,25.0,0.0,1974217,1316145,1974217,1316145,6580724,
+8.3.1,cámara de contacto-cámara de salida DN1000 en PRFV,16.0,0.0,6002716,4001810,6002716,4001810,20009052,
+8.4.1,"de By Pass Diámetro 800 mm en PRFV, incluye BR",270.0,0.8004,0,0,0,52289526,52289526,"Acopio marcado ""Revisar"" en 3.2"
+8.4.2,"de camiones atmosféricos DN 200 mm en PVC CL, incluye BR",270.0,0.0,0,9538283,15897138,6358855,31794277,
