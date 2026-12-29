@@ -207,7 +207,7 @@ if len(pv):
     items = "".join(f"<li>{e(r['tramite'])}: vence el {fecha(r['vence'])} ({r['dias_restantes']} días)</li>" for _, r in pv.iterrows())
     alertas += f'<div class="caja aviso"><b>Rendiciones que vencen en los próximos 10 días</b><ul>{items}</ul></div>'
 
-rend_pub = rend.drop(columns=["extracto_link"])
+rend_pub = rend.drop(columns=["extracto_link"], errors="ignore")
 
 secciones = f"""
 <section id="avance"><h2>Avance de obra</h2>
