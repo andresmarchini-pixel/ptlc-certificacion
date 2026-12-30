@@ -270,7 +270,8 @@ tr.alerta td{{background:#fdf0ef}} tr.aviso td{{background:#fff7e8}}
 .nota{{font-size:12px;color:#5b6b7b}} footer{{text-align:center;font-size:12px;color:#5b6b7b;padding:24px}}
 </style></head><body>
 <header><h1>Seguimiento de Certificación · PTLC Pinamar</h1>
-<p>Planta de Tratamiento de Líquidos Cloacales · Inspección CALP · Última revisión de correo y Drive: {fecha(prox['ultima_revision'])} · Sitio generado: {datetime.now(TZ_AR):%d/%m/%Y %H:%M}</p></header>
+<p>Planta de Tratamiento de Líquidos Cloacales · Inspección CALP · Última revisión de correo y Drive: {fecha(prox['ultima_revision'])} · Sitio generado: {datetime.now(TZ_AR):%d/%m/%Y %H:%M}</p><p><a href="reportes/" style="color:#7dd3fc">Reportes de obra (PDF) →</a></p>
+</header>
 <nav><a href="#avance">Avance</a><a href="#certificados">Certificados</a><a href="#contrato">Contrato</a><a href="#nacion">Nación</a><a href="#interna">Doc. interna</a></nav>
 <main>
 <div class="kpis">{kpis}</div>
