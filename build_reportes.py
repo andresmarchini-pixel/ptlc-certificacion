@@ -110,13 +110,33 @@ for c in allc:
     cert_rows.append(
         f'<tr><td>N.º {c[0]}</td><td>{c[1]}</td><td>{ar(c[2])} %</td>'
         f'<td><b>{ar(c[3])} %</b> {nota}</td><td>{m(c[4])}</td>'
-        f'<td><a class="pdf" href="{c[5]}" download>PDF</a></td></tr>')
+        f'<td><a class="pdf" href="{c[5]}" target="_blank" rel="noopener">Ver</a> <a class="pdf sec" href="{c[5]}" download>PDF</a></td></tr>')
 
 week_rows = []
 for w in weekly:
     week_rows.append(
         f'<tr><td>{w[0]}</td><td>{w[1]}</td><td>{w[2]}</td><td>{ar(w[3],1)} mm</td>'
-        f'<td><a class="pdf" href="{w[4]}" download>PDF</a></td></tr>')
+        f'<td><a class="pdf" href="{w[4]}" target="_blank" rel="noopener">Ver</a> <a class="pdf sec" href="{w[4]}" download>PDF</a></td></tr>')
+
+# ---- visor de PDF en la misma página ----
+opciones = [(f"Certificado {c[0]} · {c[1]}", c[5]) for c in allc] + [(f"Semana al {w[0]}", w[4]) for w in weekly]
+ops_html = "".join(
+    f'<option value="{f}"{" selected" if f == "PTLC_Reporte_Semanal_2026-12-25.pdf" else ""}>{e_txt}</option>'
+    for e_txt, f in opciones)
+visor = f"""
+  <div class="card visor">
+    <h2>Ver reporte</h2>
+    <p class="sub">Elegí un certificado o una semana para verlo acá. También podés abrirlo en otra pestaña con «Ver» o bajarlo con «PDF».</p>
+    <select id="sel" aria-label="Reporte a mostrar">{ops_html}</select>
+    <iframe id="visor" title="Reporte de obra" src="PTLC_Reporte_Semanal_2026-12-25.pdf"></iframe>
+    <p class="ayuda">Si el PDF no se muestra en tu celular, usá «Ver» para abrirlo en el navegador.</p>
+  </div>
+  <script>
+    document.getElementById("sel").addEventListener("change", function (ev) {{
+      document.getElementById("visor").src = ev.target.value;
+    }});
+  </script>
+"""
 
 page = f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
@@ -150,6 +170,10 @@ th {{ color:var(--mut); font-weight:600; font-size:12px; text-transform:uppercas
 .nota {{ display:block; color:var(--warn); font-size:12px; font-weight:400; margin-top:2px; }}
 a.pdf {{ display:inline-block; padding:5px 12px; border-radius:999px; background:var(--acc); color:#04201f; text-decoration:none; font-weight:700; font-size:12px; }}
 a.pdf:hover {{ filter:brightness(1.1); }}
+a.pdf.sec {{ background:transparent; color:var(--acc); border:1px solid var(--acc); }}
+.visor select {{ background:var(--card); color:var(--txt); border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:14px; max-width:100%; }}
+.visor iframe {{ width:100%; height:640px; border:1px solid var(--line); border-radius:10px; margin-top:12px; background:#fff; }}
+.visor .ayuda {{ color:var(--mut); font-size:12px; margin-top:8px; }}
 footer {{ color:var(--mut); font-size:12px; text-align:center; padding:20px; }}
 </style></head>
 <body>
@@ -166,6 +190,7 @@ footer {{ color:var(--mut); font-size:12px; text-align:center; padding:20px; }}
     <div class="kpi"><small>Día de obra</small><b>527</b></div>
   </div>
 
+  {visor}
   <div class="aviso"><b>Por qué baja el porcentaje del Cert. 17.</b> Desde el reporte del 11/12, el avance se calcula sobre el total de obra provisorio, que incluye las modificaciones de obra aprobadas. Por eso el 53,06 % del Certificado 16 y el 42,93 % del Certificado 17 son correctos, pero corresponden a bases distintas. En el reporte del 25/12 el Certificado 16 figura como 36,38 % en esa nueva base.</div>
 
   <div class="card">
