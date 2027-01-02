@@ -52,6 +52,7 @@ weekly = [
  ("11/12/2026",513,225,70.2,"PTLC_Reporte_Semanal_2026-12-11.pdf"),
  ("18/12/2026",520,232,18.9,"PTLC_Reporte_Semanal_2026-12-18.pdf"),
  ("25/12/2026",527,239,45.2,"PTLC_Reporte_Semanal_2026-12-25.pdf"),
+ ("01/01/2027",534,246,6.1,"PTLC_Reporte_Semanal_2027-01-01.pdf"),
 ]
 
 # ---- gráfico: avance acumulado por certificado (SVG) ----
@@ -121,14 +122,14 @@ for w in weekly:
 # ---- visor de PDF en la misma página ----
 opciones = [(f"Certificado {c[0]} · {c[1]}", c[5]) for c in allc] + [(f"Semana al {w[0]}", w[4]) for w in weekly]
 ops_html = "".join(
-    f'<option value="{f}"{" selected" if f == "PTLC_Reporte_Semanal_2026-12-25.pdf" else ""}>{e_txt}</option>'
+    f'<option value="{f}"{" selected" if f == "PTLC_Reporte_Semanal_2027-01-01.pdf" else ""}>{e_txt}</option>'
     for e_txt, f in opciones)
 visor = f"""
   <div class="card visor">
     <h2>Ver reporte</h2>
     <p class="sub">Elegí un certificado o una semana para verlo acá. También podés abrirlo en otra pestaña con «Ver» o bajarlo con «PDF».</p>
     <select id="sel" aria-label="Reporte a mostrar">{ops_html}</select>
-    <iframe id="visor" title="Reporte de obra" src="PTLC_Reporte_Semanal_2026-12-25.pdf"></iframe>
+    <iframe id="visor" title="Reporte de obra" src="PTLC_Reporte_Semanal_2027-01-01.pdf"></iframe>
     <p class="ayuda">Si el PDF no se muestra en tu celular, usá «Ver» para abrirlo en el navegador.</p>
   </div>
   <script>
@@ -187,7 +188,7 @@ footer {{ color:var(--mut); font-size:12px; text-align:center; padding:20px; }}
     <div class="kpi"><small>Avance acumulado (Cert. 16)</small><b>53,06 %</b></div>
     <div class="kpi"><small>Avance acumulado (Cert. 17)</small><b>42,93 %</b></div>
     <div class="kpi"><small>Monto acumulado Cert. 17</small><b>{m(13530860244.86)}</b></div>
-    <div class="kpi"><small>Día de obra</small><b>527</b></div>
+    <div class="kpi"><small>Día de obra</small><b>534</b></div>
   </div>
 
   {visor}
@@ -211,7 +212,7 @@ footer {{ color:var(--mut); font-size:12px; text-align:center; padding:20px; }}
 
 {mods_card}  <div class="card">
     <h2>Reportes semanales</h2>
-    <p class="sub">Semanas del 30/10 al 25/12/2026, con días de obra, días de inspección y lluvia registrada.</p>
+    <p class="sub">Semanas del 30/10/2026 al 01/01/2027, con días de obra, días de inspección y lluvia registrada.</p>
     <table>
       <thead><tr><th>Semana (cierre)</th><th>Día de obra</th><th>Día de inspección</th><th>Lluvia</th><th>Reporte</th></tr></thead>
       <tbody>{"".join(week_rows)}</tbody>
